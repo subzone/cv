@@ -1,3 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="jest tests" tests="0" failures="0" errors="0" time="2.971">
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="2" failures="0" errors="0" time="0.145964341">
+    <testsuite name="src/About.test.jsx" timestamp="2026-12-20T21:57:36.123Z" hostname="vm" tests="1" failures="0" errors="0" skipped="0" time="0.047056742">
+        <testcase classname="src/About.test.jsx" name="About &gt; shows the current role" time="0.044184014">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/App.test.jsx" timestamp="2026-12-20T21:57:36.124Z" hostname="vm" tests="1" failures="0" errors="0" skipped="0" time="0.098907599">
+        <testcase classname="src/App.test.jsx" name="App &gt; renders without crashing" time="0.096779112">
+        </testcase>
+    </testsuite>
 </testsuites>
