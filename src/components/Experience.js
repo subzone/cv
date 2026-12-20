@@ -32,7 +32,7 @@ const roles = [
     },
     {
         title: 'DevOps Engineer',
-        company: 'Wolters Kluwer (consulting)',
+        company: 'IGD Computer Solutions · consulting for Wolters Kluwer',
         link: 'https://www.wolterskluwer.com',
         period: 'Aug 2018 – Sep 2020',
         focus: 'CI/CD platform, observability, IaC',
