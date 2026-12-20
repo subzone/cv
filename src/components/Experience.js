@@ -6,7 +6,7 @@ const roles = [
         title: 'Head of Cloud Infrastructure',
         company: 'HTEC Group',
         link: 'https://htecgroup.com',
-        period: 'Jul 2022 – Present',
+        period: 'Apr 2026 – Present',
         focus: 'Cloud strategy, platform engineering, DevOps leadership',
         bullets: [
             'Lead cloud engineering teams of 2–7 engineers, owning infrastructure architecture, platform reliability, and DevOps capability across concurrent client engagements.',
@@ -16,6 +16,24 @@ const roles = [
             'Built custom AI agents and developer tooling on Azure OpenAI, Amazon Bedrock, and Vertex AI; led org-wide adoption of AI coding assistants and established spec-driven development practices to keep AI-assisted delivery auditable and secure.',
         ],
         tags: ['Azure', 'AWS', 'GitOps', 'Platform Eng', 'FinOps', 'AI Engineering'],
+    },
+    {
+        title: 'Head of Cloud Architecture',
+        company: 'HTEC Group',
+        link: 'https://htecgroup.com',
+        period: 'Sep 2024 – Mar 2026',
+        focus: 'Cloud architecture, pre-sales, vendor partnerships',
+        bullets: [],
+        tags: [],
+    },
+    {
+        title: 'Head of Technology · DevOps',
+        company: 'HTEC Group',
+        link: 'https://htecgroup.com',
+        period: 'Jul 2022 – Sep 2024',
+        focus: 'DevOps leadership, GitOps and platform engineering',
+        bullets: [],
+        tags: [],
     },
     {
         title: 'Senior DevOps Engineer · Tech Lead',
@@ -108,16 +126,20 @@ const Experience = () => {
                                     <div className="muted">{role.focus}</div>
                                 </div>
                             </div>
-                            <ul className="bullet-list">
-                                {role.bullets.map((item) => (
-                                    <li key={item}>{item}</li>
-                                ))}
-                            </ul>
-                            <div className="tag-row">
-                                {role.tags.map((tag) => (
-                                    <span className="tag" key={tag}>{tag}</span>
-                                ))}
-                            </div>
+                            {role.bullets.length > 0 && (
+                                <ul className="bullet-list">
+                                    {role.bullets.map((item) => (
+                                        <li key={item}>{item}</li>
+                                    ))}
+                                </ul>
+                            )}
+                            {role.tags.length > 0 && (
+                                <div className="tag-row">
+                                    {role.tags.map((tag) => (
+                                        <span className="tag" key={tag}>{tag}</span>
+                                    ))}
+                                </div>
+                            )}
                         </div>
                     </div>
                 ))}
