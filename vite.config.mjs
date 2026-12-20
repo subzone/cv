@@ -6,13 +6,14 @@ import react from '@vitejs/plugin-react';
 const csp = {
   'default-src': ["'self'"],
   'base-uri': ["'self'"],
-  'object-src': ["'self'"],
-  'script-src': ["'self'", 'https://code.jquery.com', 'https://cdn.jsdelivr.net', 'https://stackpath.bootstrapcdn.com'],
-  'style-src': ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com', 'https://stackpath.bootstrapcdn.com'],
+  'object-src': ["'none'"],
+  'script-src': ["'self'"],
+  'style-src': ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
   'font-src': ["'self'", 'https://fonts.gstatic.com'],
   'img-src': ["'self'", 'data:', 'https:'],
   'frame-src': ["'self'", 'https://www.youtube.com', 'https://www.youtube-nocookie.com'],
-  'connect-src': ["'self'", 'https://cdn.jsdelivr.net', 'https://stackpath.bootstrapcdn.com'],
+  // api.emailjs.com: contact form
+  'connect-src': ["'self'", 'https://api.emailjs.com'],
 };
 
 const cspPlugin = () => ({
