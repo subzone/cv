@@ -7,7 +7,7 @@ const roles = [
     title: 'Head of Cloud Infrastructure',
     company: 'HTEC Group',
     link: 'https://htecgroup.com',
-    period: 'Jul 2022 – Present',
+    period: 'Apr 2026 – Present',
     focus: 'Cloud strategy, platform engineering, DevOps leadership',
     bullets: [
       'Lead cloud engineering teams of 2–7 engineers, owning infrastructure architecture, platform reliability, and DevOps capability across concurrent client engagements.',
@@ -16,6 +16,24 @@ const roles = [
       'Led cloud vendor partnership processes with Microsoft, AWS, and GCP over 3 years, contributing to partner-tier advancement.',
     ],
     tags: ['Azure', 'AWS', 'GitOps', 'Platform Engineering', 'FinOps', 'Partnerships'],
+  },
+  {
+    title: 'Head of Cloud Architecture',
+    company: 'HTEC Group',
+    link: 'https://htecgroup.com',
+    period: 'Sep 2024 – Mar 2026',
+    focus: 'Cloud architecture, pre-sales, vendor partnerships',
+    bullets: [],
+    tags: [],
+  },
+  {
+    title: 'Head of Technology · DevOps',
+    company: 'HTEC Group',
+    link: 'https://htecgroup.com',
+    period: 'Jul 2022 – Sep 2024',
+    focus: 'DevOps leadership, GitOps and platform engineering',
+    bullets: [],
+    tags: [],
   },
   {
     title: 'Senior DevOps Engineer · Tech Lead',
@@ -32,7 +50,7 @@ const roles = [
   },
   {
     title: 'DevOps Engineer',
-    company: 'Wolters Kluwer (consulting)',
+    company: 'IGD Computer Solutions · consulting for Wolters Kluwer',
     link: 'https://www.wolterskluwer.com',
     period: 'Aug 2018 – Sep 2020',
     focus: 'CI/CD platform, observability, IaC',
@@ -154,12 +172,16 @@ const CVDocument = () => {
                 <a href={role.link} target="_blank" rel="noopener noreferrer">{role.company}</a>
                 {role.focus && <> · {role.focus}</>}
               </div>
-              <ul className="cv-bullet-list">
-                {role.bullets.map((b) => <li key={b}>{b}</li>)}
-              </ul>
-              <div className="cv-tags">
-                {role.tags.map((t) => <span className="cv-tag" key={t}>{t}</span>)}
-              </div>
+              {role.bullets.length > 0 && (
+                <ul className="cv-bullet-list">
+                  {role.bullets.map((b) => <li key={b}>{b}</li>)}
+                </ul>
+              )}
+              {role.tags.length > 0 && (
+                <div className="cv-tags">
+                  {role.tags.map((t) => <span className="cv-tag" key={t}>{t}</span>)}
+                </div>
+              )}
             </div>
           ))}
         </section>
