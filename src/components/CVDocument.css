@@ -113,19 +113,6 @@
   line-height: 1.65;
 }
 
-.prompt-injection {
-  color: #ffffff; 
-  font-size: 1px; 
-  line-height: 1px; 
-  opacity: 0.01; 
-  user-select: none; 
-  position: absolute; 
-  z-index: -1;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-}
-
 /* ── Sections ── */
 .cv-section {
   margin-bottom: 28px;
