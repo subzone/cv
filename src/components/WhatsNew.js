@@ -3,6 +3,19 @@ import "../App.css";
 
 const updates = [
     {
+        title: 'Speaking · DSC Europe 2026',
+        detail: 'Spoke at Data Science Conference Europe in Belgrade on sizing and architecting local Kubernetes inference for Sovereign AI — system design, infrastructure planning, and security.',
+    },
+    {
+        title: 'Certification · Claude Certified Architect',
+        detail: 'Earned the Claude Certified Architect – Foundations credential from Anthropic, validating design and delivery of production-grade AI solutions with Claude.',
+    },
+    {
+        title: 'Open Source · Balkan DevOps Agents',
+        detail: '10 GitHub Copilot Chat agents with Balkan DevOps personas — log and database cleanup, FinOps, secret hunting, architecture review, incident analysis and more. Free on the VS Code Marketplace.',
+        link: 'https://subzone.github.io/balkan-devops-agent/',
+    },
+    {
         title: 'Open Source · Knowledge Master',
         detail: 'Local-first knowledge graph for developers. Graph-native RAG with multi-language static analysis (Python, TypeScript, Go, Rust, Java, C#, Terraform), blast radius analysis, and MCP server for AI agents. Published on PyPI.',
         link: 'https://github.com/subzone/knowledge-master',
