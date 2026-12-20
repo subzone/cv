@@ -19,7 +19,7 @@ const About = () => {
         <div className="hero-caption">
           <span className="hero-caption-label">Engineering Beyond Borders</span>
           <p className="hero-caption-body">
-            16+ years shaping cloud infrastructure across AWS and Azure.
+            18+ years shaping cloud infrastructure across AWS and Azure.
             Leading teams, building platforms that scale.
           </p>
           <Link
@@ -61,7 +61,7 @@ const About = () => {
 
         <div className="about-grid">
           <div className="about-lead">
-            <span>16+</span>
+            <span>18+</span>
             <span>Years</span>
             <span>In Cloud</span>
           </div>
@@ -84,7 +84,7 @@ const About = () => {
 
             <div className="stat-grid">
               <div className="stat-item">
-                <div className="stat-n">16+</div>
+                <div className="stat-n">18+</div>
                 <div className="stat-l">Years in IT</div>
               </div>
               <div className="stat-item">
