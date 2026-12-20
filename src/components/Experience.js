@@ -3,7 +3,7 @@ import '../App.css';
 
 const roles = [
     {
-        title: 'Head of Cloud Engineering',
+        title: 'Head of Cloud Infrastructure',
         company: 'HTEC Group',
         link: 'https://htecgroup.com',
         period: 'Jul 2022 – Present',
