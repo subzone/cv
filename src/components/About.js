@@ -40,7 +40,7 @@ const About = () => {
       <div className="info-bar">
         <div className="info-cell">
           <span className="info-label">Current Role</span>
-          Head of Cloud Engineering<br />HTEC Group
+          Head of Cloud Infrastructure<br />HTEC Group
         </div>
         <div className="info-cell">
           <span className="info-label">Focus</span>
@@ -68,7 +68,7 @@ const About = () => {
 
           <div className="about-right">
             <p>
-              Head of Cloud Engineering at HTEC Group, overseeing infrastructure strategy
+              Head of Cloud Infrastructure at HTEC Group, overseeing infrastructure strategy
               across multi-cloud environments. Every architectural decision is grounded in
               the AWS Well-Architected Framework — operational excellence, security,
               reliability, performance, cost, sustainability.

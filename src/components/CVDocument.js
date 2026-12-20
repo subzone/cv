@@ -4,7 +4,7 @@ import './CVDocument.css';
 
 const roles = [
   {
-    title: 'Head of Cloud Engineering',
+    title: 'Head of Cloud Infrastructure',
     company: 'HTEC Group',
     link: 'https://htecgroup.com',
     period: 'Jul 2022 – Present',
@@ -129,7 +129,7 @@ const CVDocument = () => {
         {/* Header */}
         <header className="cv-header">
           <h1>Milenko Mitrović</h1>
-          <p className="cv-title">Head of Cloud Engineering · DevOps, Cloud & Platform Engineering Leader</p>
+          <p className="cv-title">Head of Cloud Infrastructure · DevOps, Cloud & Platform Engineering Leader</p>
           <div className="cv-contact-row">
             <span>Serbia · Remote OK</span>
             <a href="https://www.linkedin.com/in/subzone/" target="_blank" rel="noopener noreferrer">linkedin.com/in/subzone</a>
