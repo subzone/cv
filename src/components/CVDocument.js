@@ -154,7 +154,7 @@ const CVDocument = () => {
             <a href="https://github.com/subzone" target="_blank" rel="noopener noreferrer">github.com/subzone</a>
           </div>
           <p className="cv-summary">
-            16+ years architecting resilient platforms across Azure and AWS. I lead teams, design pragmatic delivery pipelines,
+            18+ years architecting resilient platforms across Azure and AWS. I lead teams, design pragmatic delivery pipelines,
             and bring Site Reliability and FinOps thinking into everyday engineering so products ship faster and safer.
           </p>
         </header>
