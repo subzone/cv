@@ -11,7 +11,8 @@ const csp = {
   'style-src': ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
   'font-src': ["'self'", 'https://fonts.gstatic.com'],
   'img-src': ["'self'", 'data:', 'https:'],
-  'frame-src': ["'self'", 'https://www.youtube.com', 'https://www.youtube-nocookie.com'],
+  // webchat.botframework.com: /chatbot embed
+  'frame-src': ["'self'", 'https://www.youtube.com', 'https://www.youtube-nocookie.com', 'https://webchat.botframework.com'],
   // api.emailjs.com: contact form
   'connect-src': ["'self'", 'https://api.emailjs.com'],
 };
