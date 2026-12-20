@@ -21,7 +21,7 @@ jobs:
     - name: Install Node.js
       uses: actions/setup-node@v3
       with:
-        node-version: '16' # Replace with the desired Node.js version
+        node-version: '22'
 
     - name: Install dependencies
       run: npm ci
