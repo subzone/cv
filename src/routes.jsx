@@ -6,7 +6,6 @@ import Education from './components/Education';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
 import ContactForm from './components/ContactForm';
-import Chatbot from './components/Chatbot';
 import Videos from './components/Videos';
 import AIResources from './components/AIResources';
 import AISsdlc from './components/AISsdlc';
@@ -25,7 +24,6 @@ export const routes = [
     { path: '/ai-ssdlc', element: <AISsdlc /> },
     { path: '/portfolio', element: <Portfolio /> },
     { path: '/contact', element: <ContactForm /> },
-    { path: '/chatbot', element: <Chatbot /> },
     { path: '/export', element: <CVDocument /> },
   ];
   
